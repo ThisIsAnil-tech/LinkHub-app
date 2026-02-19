@@ -1,0 +1,24 @@
+.icon-btn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 9px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.22s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+.icon-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  border-color: #c7d2fe;
+  box-shadow: 0 8px 20px rgba(99,102,241,0.2);
+}
